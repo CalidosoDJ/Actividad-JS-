@@ -1,0 +1,1 @@
+document.getElementById("canciones").innerHTML = "Canciones Favoritas: <br> - Lizandro Meza - Boquita Colorada <br> - Bzrp Music Sessions #52 - Bizarrap & Quevedo <br> - Los Mirlos - Chiquita Bonita <br> - Grupo Niche - Gotas de Lluvia";

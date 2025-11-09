@@ -1,0 +1,224 @@
+:root{
+    --margenes: 10px 10px 10px 10px;
+}
+@media screen and (max-width: 768px) and (min-width: 100px) {
+    header, .nav {
+        flex-direction: column;
+        align-items: center;
+    } 
+}
+*{
+    margin: 0;
+}
+body{
+    background-color: #222222;
+}
+header{
+    font-size: smaller;
+    display: flex;
+    background-color: rgb(219, 219, 219);
+    justify-content: center;
+    padding: 10px;
+    gap: 5px 5px;
+    border: 1px solid black;
+    justify-content: space-between;
+    margin: 10px 10px 10px 10px;
+    border-radius: 5px;
+    
+}
+.cabecera {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: darkcyan;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    border-radius: 2px;
+    font-size: 20px;
+}
+.cabecera:hover {
+    background-color: rgb(22, 108, 108);
+}
+.nav{
+    background-color: rgb(16, 14, 61);
+    color: white;
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    margin: 10px 10px 10px 10px;
+    border-radius: 5px;
+    border: 1px solid rgb(96, 96, 96);
+}
+.menu{
+    background-color: rgb(14, 64, 52);
+    color: black;
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    margin: var(--margenes);
+    border-radius: 5px;
+    border: 1px solid rgb(87, 87, 87);
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+section > img{
+    border-radius: 8px;
+    width: 100%;
+    height: 90%;
+}
+.posters{
+    display: grid;
+    grid-template-columns: 
+    repeat(
+        auto-fit, 
+        minmax(150px, 
+        1fr));
+    gap: 15px;
+    margin-top: 1%;
+}
+.musica{
+    background-color: rgb(61, 14, 50);
+    color: black;
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    margin: var(--margenes);
+    border-radius: 5px;
+    border: 1px solid rgb(87, 87, 87);
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.variables{
+    background-color: rgb(61, 14, 14);
+    color: black;
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    margin: var(--margenes);
+    border-radius: 5px;
+    border: 1px solid rgb(87, 87, 87);
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.menu{
+    background-color: rgb(14, 64, 52);
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    
+}
+.menu a{
+    color: white;
+    border: none;
+    text-decoration: none;
+    cursor: pointer;
+}
+a:hover {
+    color: rgb(17, 21, 223);
+}
+.comidas{
+    background-color: rgb(75, 75, 75);
+    gap: 15px;
+    /* display: flex;
+    justify-content: space-between;
+    
+    border-radius: 5px;
+    border: 1px solid rgb(0, 0, 0);
+
+     */
+    display: grid;
+    margin: var(--margenes);
+    grid-template-columns: 
+    repeat(
+        auto-fit, 
+        minmax(150px, 
+        1fr));
+}
+
+.comidas > img{
+    border-radius: 8px;
+    width: 95%;
+    height: 85%;
+    margin-top: 10px;
+    margin-left: 4px;
+}
+.musica{
+    background-color: rgb(61, 14, 50);
+    padding: 15px;
+    display: flex;
+    justify-content: space-around;
+    color: white;
+    gap: 15px;
+    
+}
+.musica img{
+    border-radius: 8px;
+    width: 30%;
+    height: 30%;
+    display: flex;
+
+}
+iframe{
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+}
+.cadenas{
+    background-color: rgb(12, 25, 87);
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    margin: var(--margenes);
+    border-radius: 5px;
+    border: 1px solid rgb(87, 87, 87);
+    color: rgb(255, 255, 255);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.cadenas2{
+    background-color: rgb(87, 12, 25);
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    margin: var(--margenes);
+    border-radius: 5px;
+    border: 1px solid rgb(87, 87, 87);
+    color: rgb(255, 255, 255);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.operacion{
+    background-color: rgb(25, 87, 12);
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    margin: var(--margenes);
+    border-radius: 5px;
+    border: 1px solid rgb(87, 87, 87);
+    color: rgb(255, 255, 255);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.operacion2{
+    background-color: rgb(164, 27, 144);
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    margin: var(--margenes);
+    border-radius: 5px;
+    border: 1px solid rgb(87, 87, 87);
+    color: rgb(255, 255, 255);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.ricos{
+    background-color: rgb(18, 116, 13);
+    padding: 10px;
+    margin: var(--margenes);
+    border-radius: 5px;
+    border: 1px solid rgb(87, 87, 87);
+    color: rgb(255, 255, 255);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.ricos li{
+    margin: 5px 0px 5px 15px;
+
+}
